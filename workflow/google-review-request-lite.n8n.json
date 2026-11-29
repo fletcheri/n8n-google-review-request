@@ -13,7 +13,7 @@
       "parameters": {
         "width": 540,
         "height": 260,
-        "content": "## Google Review Request (Lite, MIT)\n1. Edit CONFIG in **Decide** (business name, review link, Twilio number + SID).\n2. Add Twilio Basic Auth credentials on **Send SMS (Twilio)**.\n3. Activate. POST `{name, phone}` to `/webhook/review-lite/job-complete`; set your Twilio number's Messaging webhook to `/webhook/review-lite/sms-inbound` (handles STOP).\nWant email, ClickSend, a reminder, click tracking, owner alerts and AU compliance docs? See the Pro pack."
+        "content": "## Google Review Request (Lite, MIT)\n1. Edit CONFIG in **Decide** (business name, review link, Twilio number + SID).\n2. Add Twilio Basic Auth credentials on **Send SMS (Twilio)**.\n3. Activate. POST `{name, phone}` to `/webhook/review-lite/job-complete`; set your Twilio number's Messaging webhook to `/webhook/review-lite/sms-inbound` (handles STOP)."
       }
     },
     {
